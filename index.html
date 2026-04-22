@@ -13,6 +13,7 @@
             --text-light: #666;
             --accent-color: #1b5e20;
             --white: #ffffff;
+            --telegram-blue: #0088cc;
         }
 
         body {
@@ -68,11 +69,10 @@
             padding-bottom: 20px;
         }
 
-        /* تنسيق اللوجو */
         .app-logo {
             width: 100px;
             height: 100px;
-            border-radius: 22%; /* شكل الـ Squircle بتاع تطبيقات أندرويد */
+            border-radius: 22%;
             margin-bottom: 15px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
             object-fit: cover;
@@ -90,16 +90,34 @@
         li { margin-bottom: 10px; position: relative; list-style: none; }
         li::before { content: "✔"; color: var(--primary-color); position: absolute; right: -25px; font-weight: bold; }
 
-        .contact-box {
-            background-color: var(--secondary-color);
-            padding: 25px;
-            border-radius: 15px;
-            text-align: center;
+        .support-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
             margin-top: 30px;
-            border: 1px solid #dcedc8;
         }
 
-        .email-link { color: var(--primary-color); font-weight: bold; text-decoration: none; font-size: 1.1rem; }
+        .contact-box {
+            background-color: var(--secondary-color);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #dcedc8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bot-box {
+            background-color: #e3f2fd;
+            border-color: #bbdefb;
+        }
+
+        .email-link { color: var(--primary-color); font-weight: bold; text-decoration: none; font-size: 1.05rem; }
+        .bot-link { color: var(--telegram-blue); font-weight: bold; text-decoration: none; font-size: 1.05rem; }
+
+        .icon { width: 30px; margin-bottom: 10px; }
 
         /* تعديلات النسخة الإنجليزية */
         .en-mode { direction: ltr; text-align: left; }
@@ -109,6 +127,7 @@
         @media (max-width: 600px) {
             .container { margin: 10px; padding: 20px; }
             .app-logo { width: 80px; height: 80px; }
+            .support-container { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -143,10 +162,18 @@
                 <h2>3. خدمات الطرف الثالث</h2>
                 <p>قد نستخدم خدمات مثل Google Play Services لتحسين تجربة الاستخدام، وتخضع لسياسة خصوصية Google.</p>
 
-                <h2>4. التواصل معنا</h2>
-                <div class="contact-box">
-                    لديك استفسار؟ نحن هنا للمساعدة:<br>
-                    <a href="mailto:4czall@gmail.com" class="email-link">4czall@gmail.com</a>
+                <h2>4. الدعم الفني والتواصل</h2>
+                <div class="support-container">
+                    <div class="contact-box bot-box">
+                        <strong>بوت الدعم الفني (تليجرام)</strong>
+                        <span>للحصول على مساعدة فورية:</span>
+                        <a href="https://t.me/MasarifiSupportBot" class="bot-link">@MasarifiSupportBot</a>
+                    </div>
+                    <div class="contact-box">
+                        <strong>التواصل عبر البريد</strong>
+                        <span>للاستفسارات الرسمية:</span>
+                        <a href="mailto:4czall@gmail.com" class="email-link">4czall@gmail.com</a>
+                    </div>
                 </div>
             </section>
         </div>
@@ -173,10 +200,18 @@
                 <h2>3. Third-Party Services</h2>
                 <p>We may use services like Google Play Services for performance. These are governed by Google's privacy policy.</p>
 
-                <h2>4. Contact Us</h2>
-                <div class="contact-box">
-                    Have questions? Contact our support team at:<br>
-                    <a href="mailto:4czall@gmail.com" class="email-link">4czall@gmail.com</a>
+                <h2>4. Technical Support & Contact</h2>
+                <div class="support-container">
+                    <div class="contact-box bot-box">
+                        <strong>Support Bot (Telegram)</strong>
+                        <span>For instant assistance:</span>
+                        <a href="https://t.me/MasarifiSupportBot" class="bot-link">@MasarifiSupportBot</a>
+                    </div>
+                    <div class="contact-box">
+                        <strong>Email Support</strong>
+                        <span>For official inquiries:</span>
+                        <a href="mailto:4czall@gmail.com" class="email-link">4czall@gmail.com</a>
+                    </div>
                 </div>
             </section>
         </div>
